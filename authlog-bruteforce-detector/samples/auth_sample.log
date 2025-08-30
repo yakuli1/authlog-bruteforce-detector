@@ -1,0 +1,18 @@
+2025-08-17T12:55:02.608190-04:00 kali sshd-session[2602]: Failed password for invalid user wronguser from ::1 port 38642 ssh2
+2025-08-17T12:55:07.298294-04:00 kali sshd-session[2602]: Failed password for invalid user wronguser from ::1 port 38642 ssh2
+2025-08-17T12:55:13.949547-04:00 kali sshd-session[2602]: Failed password for invalid user wronguser from ::1 port 38642 ssh2
+2025-08-17T12:55:31.617531-04:00 kali sshd-session[2838]: Failed password for invalid user wronguser from ::1 port 47354 ssh2
+2025-08-17T12:55:35.827010-04:00 kali sshd-session[2838]: Failed password for invalid user wronguser from ::1 port 47354 ssh2
+2025-08-17T12:55:39.863317-04:00 kali sshd-session[2838]: Failed password for invalid user wronguser from ::1 port 47354 ssh2
+2025-08-18T15:14:19.961331-04:00 kali sshd-session[5885]: Failed password for invalid user asd from ::1 port 44760 ssh2
+2025-08-18T15:14:24.405739-04:00 kali sshd-session[5885]: Failed password for invalid user asd from ::1 port 44760 ssh2
+2025-08-18T15:14:28.356880-04:00 kali sshd-session[5885]: Failed password for invalid user asd from ::1 port 44760 ssh2
+2025-08-18T15:14:37.752998-04:00 kali sshd-session[6037]: Failed password for invalid user asd from ::1 port 60386 ssh2
+2025-08-18T15:14:42.595888-04:00 kali sshd-session[6037]: Failed password for invalid user asd from ::1 port 60386 ssh2
+2025-08-18T15:14:46.344625-04:00 kali sshd-session[6037]: Failed password for invalid user asd from ::1 port 60386 ssh2
+2025-08-23T18:49:50.657558-04:00 kali sshd-session[4239]: Failed password for kali from 127.0.0.1 port 46958 ssh2
+2025-08-23T18:49:57.167971-04:00 kali sshd-session[4239]: Failed password for kali from 127.0.0.1 port 46958 ssh2
+2025-08-23T18:50:01.284113-04:00 kali sshd-session[4239]: Failed password for kali from 127.0.0.1 port 46958 ssh2
+2025-08-23T18:50:12.579768-04:00 kali sshd-session[4514]: Failed password for kali from 127.0.0.1 port 49586 ssh2
+2025-08-23T18:50:16.208833-04:00 kali sshd-session[4514]: Failed password for kali from 127.0.0.1 port 49586 ssh2
+2025-08-23T18:50:20.297854-04:00 kali sshd-session[4514]: Failed password for kali from 127.0.0.1 port 49586 ssh2
